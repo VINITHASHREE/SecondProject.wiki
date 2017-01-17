@@ -4,9 +4,9 @@ Welcome to the SecondProject wiki!
 
 ##We need to create,
 
-Role(Student,Alumini)
-Blog
-Forum
-Comment
-Chat
-Job
+* Role(Student,Alumini)
+* Blog
+* Forum
+* Comment
+* Chat
+* Job
